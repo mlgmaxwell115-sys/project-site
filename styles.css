@@ -1,0 +1,92 @@
+
+/* ======================
+   BASIC RESET
+   ====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ======================
+  SITE TITLE (LOGO)
+  ====================== */
+.logo {
+ color: #e5e5e5;          /* CHANGE THIS COLOR */
+ font-size: 28px;
+ font-weight: bold;
+}
+
+
+/* ======================
+   GLOBAL COLORS
+   ====================== */
+body {
+  background-color: #95B2B8;   /* light grey */
+  color: #1a1a1a;              /* dark grey text */
+  font-family: Arial, sans-serif;
+}
+
+/* ======================
+   HEADER
+   ====================== */
+header {
+  background-color: #2b2b2b;   /* dark grey */
+  padding: 20px;
+}
+
+.nav-links a {
+  color: #f2f2f2;
+  text-decoration: none;
+  margin-left: 15px;
+  overflow: hidden;
+}
+
+nav ul {
+  list-style: none;
+}
+
+.nav-links a:hover {
+  color: red;
+}
+.nav-links li{
+  float: left;
+}
+
+/* ======================
+   HERO
+   ====================== */
+.hero {
+  background-color: #859fa4;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero button {
+  background-color: rgb(218, 17, 17);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+/* ======================
+   CONTENT
+   ====================== */
+.content-section {
+  background-color: #f3f7f8;
+  padding: 20px;
+  margin: 20px;
+  border-left: 6px solid rgb(218, 17, 17);
+}
+
+/* ======================
+   FOOTER
+   ====================== */
+footer {
+  background-color: #2b2b2b;
+  color: #ccc;
+  text-align: center;
+  padding: 15px;
+}
